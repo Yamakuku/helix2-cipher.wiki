@@ -1,6 +1,6 @@
 Welcome to the helix2-cipher wiki!
 
-I've tried to create a stream cipher using nested and more operation complexity.
+I've tried to create a stream cipher using nested and more complex operations than the standard stream ciphers.
 
 Each shuffle contains 4 compound (complex) and 4 simple operations
 
