@@ -6,7 +6,7 @@ Each shuffle contains 4 compound (complex) and 4 simple operations
 
 ![helix2-compond](https://github.com/user-attachments/assets/72f8ca66-c12d-4d67-8dc5-a32b210d1882)
 
-![helix2-simple](https://github.com/user-attachments/assets/33119f94-0262-46f1-855b-383e9f8b7b5e)
+![helix2-simple](https://github.com/user-attachments/assets/c64bc039-9e50-4436-ab40-1424a5b0393a)
 
 Followed by the addition of the original state.
 
