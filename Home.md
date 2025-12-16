@@ -1,14 +1,6 @@
 # Welcome to the helix2-cipher wiki!
 
-## Security Testing
-
-**Statistical Randomness**: Passes both Dieharder and PractRand test suites
-- PractRand: 32GB output with no anomalies detected
-- Dieharder: All tests pass with healthy p-values
-
-⚠️ Statistical tests only verify randomness, not cryptographic strength.
-
-Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a educational/hobby project.
+⚠️ Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a educational/hobby project.
 
 ## Background
 
@@ -31,6 +23,17 @@ Followed by the addition of the original state.
 The entire round is (including state addition) is performed twice.
 
 The combination of complex, simple and two rounds, is what I found was the best in order of security and performance.
+
+## Security Testing
+
+**Statistical Randomness**: Passes both Dieharder and PractRand test suites
+- PractRand: 32GB output with no anomalies detected
+- Dieharder: All tests pass with healthy p-values
+
+⚠️ Statistical tests only verify randomness, not cryptographic strength.
+
+Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a educational/hobby project.
+
 
 ## More infomation
 
