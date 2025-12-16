@@ -26,6 +26,5 @@ The combination of complex, simple and two rounds, is what I found was the best 
 
 ## More infomation
 
-See the 
-[repository](https://github.com/Yamakuku/helix2-cipher/)
-[README.md](https://github.com/Yamakuku/helix2-cipher/blob/develop/README.md)
+* [repository](https://github.com/Yamakuku/helix2-cipher/)
+* [README.md](https://github.com/Yamakuku/helix2-cipher/blob/develop/README.md)
