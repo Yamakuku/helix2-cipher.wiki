@@ -20,7 +20,7 @@ Each shuffle operation is performed on the 16 32-bits fields (0:15) 12 times (Ro
 
 Followed by the addition of the original state.
 
-The entire round is (including state addition) is performed twice.
+The entire round (including state addition) is performed twice.
 
 The combination of complex, simple and two rounds, is what I found was the best in order of security and performance.
 
