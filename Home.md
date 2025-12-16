@@ -32,7 +32,7 @@ The combination of complex, simple and two rounds, is what I found was the best,
 
 ⚠️ Statistical tests only verify randomness, not cryptographic strength.
 
-Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a educational/hobby project.
+Educational Cipher: Helix2 has NOT undergone formal cryptanalysis. This is a educational/hobby project.
 
 
 ## More infomation
