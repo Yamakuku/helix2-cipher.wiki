@@ -8,8 +8,12 @@ Each shuffle contains 4 compound (complex) and 4 simple operations
 
 ![helix2-simple](https://github.com/user-attachments/assets/c64bc039-9e50-4436-ab40-1424a5b0393a)
 
+Each shuffle operation is performed on the 16 32-bits fields (0:15) 12 times (Row-wise mixing (horizontal), Column-wise mixing (vertical) and Diagonal mixing (cross-diffusion)
+
+![helix2-pattern](https://github.com/user-attachments/assets/388ddb64-6546-47ae-8474-16099fac6eb2)
+
 Followed by the addition of the original state.
 
-The entire shuffle and addition is performed twice.
+The entire round is (including state addition) is performed twice.
 
 The combination of complex, simple and two rounds, is what I found was the best in order of security and performance.
