@@ -1,6 +1,12 @@
-Welcome to the helix2-cipher wiki!
+# Welcome to the helix2-cipher wiki!
+
+⚠️ Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a learning project.
+
+## Background
 
 I've tried to create a stream cipher using nested and more complex operations than the standard stream ciphers.
+
+## The operation
 
 Each shuffle contains 4 compound (complex) and 4 simple operations
 
@@ -17,3 +23,9 @@ Followed by the addition of the original state.
 The entire round is (including state addition) is performed twice.
 
 The combination of complex, simple and two rounds, is what I found was the best in order of security and performance.
+
+## More infomation
+
+See the 
+[repository](https://github.com/Yamakuku/helix2-cipher/)
+[README.md](https://github.com/Yamakuku/helix2-cipher/blob/develop/README.md)
