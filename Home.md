@@ -6,8 +6,9 @@
 - PractRand: 32GB output with no anomalies detected
 - Dieharder: All tests pass with healthy p-values
 
-**Caveat**: Statistical tests only verify randomness, not cryptographic strength.
-⚠️ Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a educational/hobby project.
+⚠️ Statistical tests only verify randomness, not cryptographic strength.
+
+Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a educational/hobby project.
 
 ## Background
 
