@@ -1,6 +1,6 @@
 # Welcome to the helix2-cipher wiki!
 
-⚠️ Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a learning project.
+⚠️ Educational Cipher: Helix-2 has NOT undergone formal cryptanalysis. This is a educational/hobby project.
 
 ## Background
 
