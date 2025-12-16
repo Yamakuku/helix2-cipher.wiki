@@ -22,7 +22,7 @@ Followed by the addition of the original state.
 
 The entire round (including state addition) is performed twice.
 
-The combination of complex, simple and two rounds, is what I found was the best in order of security and performance.
+The combination of complex, simple and two rounds, is what I found was the best, in order of security and performance.
 
 ## Security Testing
 
