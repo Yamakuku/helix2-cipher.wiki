@@ -14,7 +14,7 @@ Each shuffle contains 4 compound (complex) and 4 simple operations
 
 ![helix2-simple](https://github.com/user-attachments/assets/c64bc039-9e50-4436-ab40-1424a5b0393a)
 
-Each shuffle operation is performed on the 16 32-bits fields (0:15) 16 times.
+Each shuffle operation is performed on the 16 x 32-bits fields (0:15) 16 times.
 * 1st round ; (Row-wise mixing (horizontal) and Diagonal mixing (cross-diffusion) (#1:#8).
 * 2nd round ; Column-wise mixing (vertical) and including mirrored Diagonal mixing (#9:#16).
 
